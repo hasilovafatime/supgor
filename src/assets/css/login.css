@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.heroinput{
+    border-radius: 20px;
+ display: flex;
+
+ justify-content: center;
+}
+.boxin{
+  width: 400px; height: 70vh;
+  border-radius: 15px;
+background: white; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+ border: none !important;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 30px;
+  
+  .pass,.user{
+    
+    input{
+      width: 350px;
+      height: 50px;
+   padding-left: 20px; margin-left: 20px;
+        border-radius: 20px;
+      border: 1px rgba(128, 128, 128, 0.336) solid;
+      
+       &::placeholder {
+  color: rgb(209, 189, 189) !important;
+}
+    
+    }
+  }
+  .check{
+    display: flex;
+    flex-direction: row;
+    padding-left: 30px;
+    gap: 10px;
+  }
+  
+  h3{
+    color:rgb(6,76,80);
+    font-weight: bold;
+    text-align: center;
+  }
+  button{
+    width: 350px; height: 45px;
+    border-radius: 20px;
+    border: 1px solid rgba(128, 128, 128, 0.808);
+    margin-left: 30px;
+    &:hover{
+      background: linear-gradient(to right, #cc99ff 0%, #ebf3dc 100%);
+      color: white;
+
+    }
+    span{
+      font-weight: bold;
+      font-size: 18px;
+      
+    }
+  }
+  p{
+    color:rgb(4, 4, 56);
+    text-align: center;
+  }
+}
